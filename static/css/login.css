@@ -1,0 +1,113 @@
+/* Hacer que todo el wrapper ocupe toda la pantalla con fondo */
+.login-wrapper {
+    min-height: 100vh;          /* altura de toda la pantalla */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../images/barber_bg_highres.jpg'); /* ruta correcta desde static/css */
+    background-size: cover;      /* cubrir toda la pantalla */
+    background-position: center; /* centrar la imagen */
+    background-repeat: no-repeat;
+}
+
+/* Contenedor del login */
+.login-container {
+    width: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    background-color: rgba(0,0,0,0.6); /* semi-transparente */
+    color: white;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    font-family: 'Arial', sans-serif;
+}
+
+/* Logo */
+.login-logo img {
+    width: 80px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+/* Form groups */
+.form-group {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 35px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 1em;
+}
+
+/* Iconos dentro de inputs */
+.form-group .icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Recordarme y enlace */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-options a {
+    color: #FFD700;
+    text-decoration: none;
+}
+
+.form-options a:hover {
+    text-decoration: underline;
+}
+
+/* Botón */
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background-color: #FFD700;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #e6c200;
+}
+
+/* Enlace de registro */
+.signup-link {
+    margin-top: 20px;
+}
+
+.signup-link a {
+    color: #FFD700;
+    text-decoration: none;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive: ajustar en móviles */
+@media (max-width: 500px) {
+    .login-container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .login-logo img {
+        width: 60px;
+    }
+}
